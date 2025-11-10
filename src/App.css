@@ -1,0 +1,25 @@
+/* App.css */
+
+/* Reseta o comportamento padrão do navegador para evitar problemas de rolagem */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden; /* Impede a rolagem horizontal */
+}
+
+/* Esta é a nossa nova classe principal para todas as seções.
+  Ela garante que cada seção ocupe PELO MENOS a altura da tela, 
+  mas permite que ela cresça se o conteúdo for maior.
+*/
+.section-container {
+    width: 100%;
+    min-height: 100vh; /* A MUDANÇA MAIS IMPORTANTE: de height para min-height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px; /* Espaçamento interno para o conteúdo não colar nas bordas */
+    box-sizing: border-box; /* Garante que o padding não cause problemas de layout */
+}

@@ -1,0 +1,318 @@
+html, body {
+  height: auto;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* Mantém a barra de rolagem horizontal escondida */
+}
+
+/* Regra de segurança para suas seções principais */
+.principal, 
+.principal2, 
+.principal3, 
+.principal4, 
+.principal5, 
+.principal6 {
+  height: auto !important; /* Força a altura a ser automática, resolvendo a sobreposição */
+  min-height: 100vh;
+}
+
+/* Em telas pequenas, a altura mínima deve ser removida */
+@media (max-width: 768px) {
+  .principal, 
+  .principal2, 
+  .principal3, 
+  .principal4, 
+  .principal5, 
+  .principal6 {
+      min-height: 0; /* Permite que a seção tenha o tamanho do seu conteúdo em mobile */
+  }
+}
+
+.principal6{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding-top: 10vh;
+}
+
+
+/* From Uiverse.io by KhoroshN */ 
+.card6 {
+    position: relative;
+    width: 60%;
+    height: 60%;
+    background: lightgrey;
+    border-radius: 1.6em;
+    overflow: hidden;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 0.8em 3em 0px;
+    transition: all 1s ease-in-out;
+    user-select: none;
+  }
+  
+  .background {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+      circle at 100% 107%,
+      #ff89cc 0%,
+      #9cb8ec 30%,
+      #00ffee 60%,
+      #62c2fe 100%
+    );
+  }
+  
+  .logo {
+    position: absolute;
+    right: 50%;
+    bottom: 50%;
+    transform: translate(50%, 50%);
+    transition: all 0.6s ease-in-out;
+  }
+  
+  .logo .logo-svg {
+    fill: #212121;
+    width: 3em;
+    height: 3em;
+  }
+  
+  .icon {
+    display: inline-block;
+    width: 2em;
+    height: 2em;
+  }
+  
+  .icon .svg {
+    fill: rgba(255, 255, 255, 0.797);
+    width: 100hw;
+    transition: all 0.5s ease-in-out;
+  }
+  
+  .box {
+    position: absolute;
+    padding: 1em;
+    text-align: right;
+    background: rgba(255, 255, 255, 0.389);
+    border-top: 0.2em solid rgb(255, 255, 255);
+    border-right: 0.1em solid white;
+    border-radius: 10% 13% 42% 0%/10% 12% 75% 0%;
+    box-shadow: rgba(100, 100, 111, 0.364) -0.8em 0.8em 3em 0px;
+    transform-origin: bottom left;
+    transition: all 1s ease-in-out;
+  }
+  
+  .box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    opacity: 0;
+    transition: all 0.5s ease-in-out;
+  }
+  
+  .box:hover .svg {
+    fill: white;
+  }
+  
+  .box1 {
+    width: 70%;
+    height: 70%;
+    bottom: -70%;
+    left: -70%;
+  }
+  
+  .box1::before {
+    background: radial-gradient(
+      circle at 30% 107%,
+      #fdf497 0%,
+      #fdf497 5%,
+      #ff53d4 60%,
+      #62c2fe 90%
+    );
+  }
+  
+  .box1:hover::before {
+    opacity: 1;
+  }
+  
+  .box1:hover .icon .svg {
+    filter: drop-shadow(0 0 0.5em white);
+  }
+  
+  .box2 {
+    width: 50%;
+    height: 50%;
+    bottom: -50%;
+    left: -50%;
+    transition-delay: 0.2s;
+  }
+  
+  .box2::before {
+    background: radial-gradient(circle at 30% 107%, #91e9ff 0%, #00acee 90%);
+  }
+  
+  .box2:hover::before {
+    opacity: 1;
+  }
+  
+  .box2:hover .icon .svg {
+    filter: drop-shadow(0 0 0.5em white);
+  }
+  
+  .box3 {
+    width: 30%;
+    height: 30%;
+    bottom: -30%;
+    left: -30%;
+    transition-delay: 0.4s;
+  }
+  
+  .box3::before {
+    background: radial-gradient(circle at 30% 107%, #969fff 0%, #b349ff 90%);
+  }
+  
+  .box3:hover::before {
+    opacity: 1;
+  }
+  
+  .box3:hover .icon .svg {
+    filter: drop-shadow(0 0 0.5em white);
+  }
+  
+  .box4 {
+    width: 10%;
+    height: 10%;
+    bottom: -10%;
+    left: -10%;
+    transition-delay: 0.6s;
+  }
+  
+  .card6:hover {
+    transform: scale(1.1);
+  }
+  
+  .card6:hover .box {
+    bottom: -0.1em;
+    left: -0.1em;
+  }
+  
+  .card6:hover .logo {
+    transform: translate(0, 0);
+    bottom: 2em;
+    right: 2em;
+  }
+  
+  .parca{
+    width: 60%;
+    height: 100vh;
+  }
+
+  /* ============================================= */
+/* Adaptação para Dispositivos Móveis */
+/* ============================================= */
+@media (max-width: 768px) {
+  /* Ajusta o container principal para evitar sobreposição e rolagem */
+  .principal6 {
+      height: auto; /* A altura se adapta ao conteúdo */
+      padding-top: 5vh; /* Diminui o espaçamento superior */
+      display: flex; /* Mantém o display flex para centralizar */
+      flex-direction: column; /* Empilha o conteúdo */
+      align-items: center; /* Centraliza horizontalmente */
+  }
+
+  /* Redefine as dimensões do cartão para ocupar mais espaço na tela */
+  .card6 {
+      width: 80%; /* Ocupa mais largura */
+      height: 300px; /* Define uma altura fixa para evitar o achatamento */
+      box-shadow: rgba(100, 100, 111, 0.2) 0px 5px 15px 0px; /* Sombra menor */
+  }
+
+  /* Ajusta o contêiner .parca */
+  .parca {
+      width: 100%; /* Ocupa a largura total do container */
+      height: auto; /* Permite que a altura se ajuste */
+  }
+
+  /* Reposiciona o logo para mobile */
+  .logo {
+      position: relative; /* Usa posicionamento relativo */
+      bottom: auto;
+      right: auto;
+      transform: none; /* Remove a transformação de centralização */
+      margin-top: 1em; /* Adiciona uma pequena margem superior */
+  }
+
+  /* Reduz o tamanho do logo */
+  .logo .logo-svg {
+      width: 2.5em;
+      height: 2.5em;
+  }
+
+  /* Desativa a animação de hover */
+  .card6:hover {
+      transform: none; /* Remove o zoom no hover */
+  }
+
+  .card6:hover .box {
+      bottom: -70%; /* Retorna a caixa para sua posição original */
+      left: -70%;
+  }
+
+  .card6:hover .logo {
+      bottom: 50%;
+      right: 50%;
+      transform: translate(50%, 50%); /* Retorna o logo para a posição original */
+  }
+
+  /* Ajusta o tamanho e a opacidade das caixas .box para que sejam visíveis */
+  .box {
+      opacity: 1; /* Garante que a caixa seja visível em mobile */
+      width: 50%;
+      height: 50%;
+      bottom: -50%;
+      left: -50%;
+      transition: none; /* Desativa a transição para evitar problemas */
+  }
+
+  .box::before {
+      opacity: 0;
+  }
+
+  .box:hover::before {
+      opacity: 0;
+  }
+
+  .box:hover .icon .svg {
+      filter: none;
+  }
+
+  /* Torna os ícones visíveis e alinhados */
+  .icon {
+      display: block; /* Garante que os ícones fiquem um abaixo do outro */
+      margin: 1em auto;
+      width: 2em;
+      height: 2em;
+  }
+
+  .icon .svg {
+      fill: white;
+  }
+
+  .box1, .box2, .box3, .box4 {
+      transition-delay: 0s; /* Remove o atraso de transição */
+      transform: none;
+      bottom: auto;
+      left: auto;
+      position: static;
+      margin: 10px auto;
+      width: 80%;
+      height: auto;
+  }
+
+  .box1::before, .box2::before, .box3::before {
+      display: none;
+  }
+}

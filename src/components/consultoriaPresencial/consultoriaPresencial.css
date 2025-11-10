@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap') Oswald;
+
+
+
+.principal2{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    display: grid;
+}
+
+.texto-planos{
+    padding-top: 5%;
+}
+
+.texto2{
+    color: black;
+    text-align: center;
+    font-family: Oswald;
+    font-weight: bold;
+    font-size: larger;
+}
+
+
+/* From Uiverse.io by suleymanlaarabidev */ 
+.cards{
+    width: 190px;
+    height: 254px;
+    background: white;
+    transition: all 0.4s;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 5px  red;
+    font-size: 30px;
+    font-weight: 900;
+  }
+  
+  .cards:hover{
+    border-radius: 15px;
+    cursor: pointer;
+    transform: scale(1.2);
+    box-shadow: 0px 0px 10px 5px  red;
+    background: white;
+  }
+  
+  .first-content {
+    height: 100%;
+    width: 100%;
+    transition: all 0.4s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    border-radius: 15px;
+  }
+  
+  .cards:hover .first-content {
+    height: 0px;
+    opacity: 0;
+  }
+  
+  .second-content {
+    height: 0%;
+    width: 100%;
+    opacity: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    transition: all 0.4s;
+    font-size: 0px;
+    transform: rotate(90deg) scale(-1);
+  }
+  
+  .cards:hover .second-content {
+    opacity: 1;
+    height: 100%;
+    font-size: 1.8rem;
+    transform: rotate(0deg);
+  }
+  
+
+
+.cardiv{
+    display: flex;
+    justify-content: space-around;
+
+    
+}
+
+
+/* From Uiverse.io by Yaya12085 */ 
+.plan {
+    border-radius: 16px;
+    box-shadow: 0 30px 30px -25px red;
+    padding: 10px;
+    background-color: white;
+    color:black;
+    max-width: 300px;
+    font-size: small;
+  }
+  
+  .plan strong {
+    font-weight: normal;
+    color: white;
+  }
+  
+  .plan .inner {
+    align-items: center;
+    padding: 20px;
+    padding-top: 40px;
+    background-color: white;
+    border-radius: 12px;
+    position: relative;
+  }
+  
+  .plan .pricing {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: black;
+    border-radius: 99em 0 0 99em;
+    display: flex;
+    align-items: center;
+    padding: 0.625em 0.75em;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+  }
+  
+  .plan .pricing small {
+    color: #707a91;
+    font-size: 0.75em;
+    margin-left: 0.25em;
+  }
+  
+  .plan .title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: #425675;
+  }
+  
+  .plan .title + * {
+    margin-top: 0.75rem;
+  }
+  
+  .plan .info + * {
+    margin-top: 1rem;
+  }
+  
+  .plan .features {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .plan .features li {
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    gap: 0.5rem;
+  }
+  
+  .plan .features li + * {
+    margin-top: 0.75rem;
+  }
+  
+  .plan .features .icon {
+    background-color: red;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+  }
+  
+  .plan .features .icon svg {
+    width: 20px;
+    height: 10px;
+  }
+  
+  .plan .features + * {
+    margin-top: 1.25rem;
+  }
+  
+  .plan .action {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+  }
+  
+  .plan .button {
+    background-color: black;
+    border-radius: 6px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 1.125rem;
+    text-align: center;
+    border: 0;
+    outline: 0;
+    width: 100%;
+    padding: 0.625em 0.75em;
+    text-decoration: none;
+  }
+  
+  .plan .button:hover, .plan .button:focus {
+    background-color: #4133B7;
+  }
+
+  .titulo2{
+    font-family: Oswald;
+    font-size: xx-large;
+    text-align: center;
+    font-weight: bold;
+
+  }
+
+  @media (max-width: 768px) {
+    /* Ajusta o container principal para ter altura automática */
+    .principal2 {
+        height: auto; /* A altura se ajusta ao conteúdo */
+        padding: 40px 0; /* Adiciona espaçamento vertical */
+    }
+
+    .titulo2, .texto2 {
+      font-size: 1.5rem; /* Reduz o tamanho da fonte para melhor leitura */
+      margin-bottom: 10px;
+  }
+  }

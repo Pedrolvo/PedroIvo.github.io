@@ -1,0 +1,253 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap') Oswald;
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@200..700&display=swap') Aton;
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* Isso impede a barra de rolagem horizontal */
+}
+
+.styled-header {
+    text-align: center;
+    height: 5%;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.styled-logo {
+    width: 50%;
+    position: absolute;
+    left: 25%;
+    bottom: 20%;
+    right: auto;
+    border: none;
+}
+.styled-video {
+    width: 25%;
+    position: absolute;
+    bottom: 5%;;
+    right: 10%;
+}
+
+.styled-sobre {
+    display: flex;
+    justify-content:space-between;
+}
+
+.styled-texto{
+    position: absolute;
+    left: 10%;
+    top: 40%;
+    right: 50%;
+    color: black;
+    text-align: justify;
+    font-family: Oswald;
+    font-weight: bolder;
+    font-size:larger;
+
+}
+
+.styled-titulo {
+    position: absolute;
+    left: 10%;
+    top: 50%;
+    color: aliceblue;
+}
+
+.styled-letreiro{
+    position: absolute;
+    bottom: 0;
+    color: white;
+    background-color: black;
+    width: 100%;
+    overflow: hidden;
+    font-family:  Aton;
+    font-size: large;
+}
+
+@keyframes slide {
+    from{
+        -moz-transform: translateX(-100%);
+        -webkit-transform: translateX(-100%);
+        transform: translateX(-100%);
+    }
+    to{
+        -moz-transform: translateX(100%);
+        -webkit-transform: translateX(100%);
+        transform: translateX(100%);
+    }
+}
+
+.styled-texto-letreiro {
+    transform: translateX(-100%);
+    animation: slide 30s  infinite;
+    text-align: right;
+}
+
+
+
+/* From Uiverse.io by elisapi */ 
+.card1 {
+    width: fit-content;
+    height: fit-content;
+    background-color: transparent;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    gap: 20px;
+  }
+  
+  /* for all social containers*/
+  .socialContainer {
+    width: 52px;
+    height: 52px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    transition-duration: 0.3s;
+    border-radius: 30px;
+  }
+  /* instagram*/
+  .containerOne:hover {
+    background-color: #d62976;
+    transition-duration: 0.3s;
+    transform: scale(1.2);
+  }
+  /* twitter*/
+  .containerTwo:hover {
+    background-color: #00acee;
+    transition-duration: 0.3s;
+    transform: scale(1.2);
+  }
+  /* linkdin*/
+  .containerThree:hover {
+    background-color: #0072b1;
+    transition-duration: 0.3s;
+    transform: scale(1.2);
+  }
+  /* Whatsapp*/
+  .containerFour:hover {
+    background-color: #128c7e;
+    transition-duration: 0.3s;
+    transform: scale(1.2);
+  }
+  
+  .socialContainer:active {
+    transform: scale(0.9);
+    transition-duration: 0.3s;
+  }
+  
+  .socialSvg {
+    width: 17px;
+  }
+  
+  .socialSvg path {
+    fill: rgb(255, 255, 255);
+  }
+  
+  .socialContainer:hover .socialSvg {
+    animation: slide-in-top 0.3s both;
+  }
+  
+  @keyframes slide-in-top {
+    0% {
+      transform: translateY(-50px);
+      opacity: 0;
+    }
+  
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  
+
+  .redes{
+    position: relative;
+    justify-self: end;
+}
+
+@media (max-width: 930px) {
+  /* Reseta a margem e padding padrão para dispositivos móveis para evitar barras de rolagem */
+  body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+  }
+
+  /* Redefine os elementos principais para um layout de fluxo de documento (vertical) */
+  .styled-header,
+  .styled-logo,
+  .styled-video,
+  .styled-texto,
+  .styled-titulo,
+  .styled-sobre {
+      position: static; /* Remove o posicionamento absoluto para que os elementos sigam o fluxo */
+      display: block;   /* Garante que os elementos ocupem sua própria linha */
+      width: 100%;      /* Fazem com que ocupem a largura total */
+      margin: 0 auto;   /* Centraliza blocos com margem automática */
+  }
+
+  /* Ajustes específicos para cada elemento */
+  .styled-logo {
+      width: 100%; /* Logo um pouco maior para dispositivos móveis */
+      margin: 0px auto;
+      margin-top: 0;
+  }
+  
+  .styled-titulo {
+      color: black; /* Altera a cor para ser visível em fundo claro, se necessário */
+      text-align: center;
+      font-size: 2em; /* Diminui o tamanho da fonte do título */
+      margin-top: 30px;
+  }
+
+  .styled-texto {
+      font-size: 1em; /* Diminui o tamanho da fonte do texto */
+      width: 90%; /* Adiciona margem lateral para evitar que o texto fique colado nas bordas */
+      margin: 150px auto;
+      margin-bottom: 0;
+      text-align: justify;
+  }
+
+  .styled-video {
+      width: 90%; /* Video ocupa a maior parte da tela, com margem */
+      margin: 0px auto;
+  }
+  
+  .styled-sobre {
+      display: flex;
+      flex-direction: column; /* Organiza os elementos internos em uma coluna */
+      align-items: center; /* Centraliza os itens horizontalmente */
+  }
+
+  /* Ajusta o letreiro na parte inferior para garantir que ele se encaixe */
+  .styled-letreiro {
+      position: fixed; /* Mantém o letreiro visível na parte inferior */
+      bottom: 10;
+      font-size: medium;
+      display: none;
+  }
+
+  /* Reposiciona as redes sociais */
+  .redes {
+      position: static;
+      margin: 0px auto; /* Centraliza o bloco de ícones */
+      margin-bottom: 0px;
+  }
+
+  /* Ajusta o layout do cartão de redes sociais */
+  .card1 {
+      display: flex;
+      flex-direction: row; /* Mantém os ícones em linha */
+      justify-content: center;
+      gap: 10px;
+      padding: 10px 0;
+      margin: auto;
+      margin-bottom: 0;
+  }
+}

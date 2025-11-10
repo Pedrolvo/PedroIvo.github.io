@@ -1,0 +1,140 @@
+
+
+.principal3{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+/* From Uiverse.io by arshshaikh06 */ 
+.container {
+    height: 80%;
+    width: 80%;
+    border-radius: 1em;
+    overflow: hidden;
+    box-shadow: 0 10px 20px red;
+    font-family: sans-serif;
+  }
+  
+  .palette {
+    display: flex;
+    height: 86%;
+    width: 100%;
+  }
+  
+  .color {
+    height: 100%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: red;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: flex 0.1s linear;
+  }
+  
+  .color span {
+    opacity: 0;
+    transition: opacity 0.1s linear;
+  }
+  
+  .color:nth-child(1) {
+    background-image: url('../../imagens/1antes.jpg');
+    background-size: cover;
+    background-position: 50%;
+}
+  
+  .color:nth-child(2) {
+    background: #2a9d8f;
+  }
+  
+  .color:nth-child(3) {
+    background: #e9c46a;
+  }
+  
+  .color:nth-child(4) {
+    background: #f4a261;
+  }
+  
+  .color:nth-child(5) {
+    background: #e76f51;
+  }
+  
+  .color:hover {
+    flex: 2;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  }
+  
+  .color:hover span {
+    opacity: 1;
+  }
+  
+  #stats {
+    height: 80%;
+    width: 100%;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1.5em;
+    box-sizing: border-box;
+    color: black;
+    font-size: large;
+    font-weight: bold;
+  }
+  
+  #stats svg {
+    fill: black;
+    transform: scale(1.2);
+  }
+
+  /* ============================================= */
+/* Adaptação para Dispositivos Móveis            */
+/* ============================================= */
+@media (max-width: 768px) {
+  /* Ajusta a seção principal para ter altura automática */
+  .principal3 {
+      height: auto;
+      padding: 40px 0; /* Adiciona espaçamento vertical */
+  }
+
+  /* Ajusta o container principal */
+  .container {
+      width: 90%; /* Ocupa mais espaço na tela */
+      height: auto; /* Altura se ajusta ao conteúdo */
+  }
+
+  /* A MUDANÇA PRINCIPAL: De linha para coluna */
+  .palette {
+      flex-direction: column; /* Empilha as imagens verticalmente */
+      height: auto;
+  }
+
+  /* Ajusta cada bloco de cor/imagem */
+  .color {
+      flex: none; /* Remove a propriedade flex para que não cresçam */
+      width: 100%;
+      height: 150px; /* Define uma altura fixa para cada bloco */
+  }
+
+  /* Torna o texto sempre visível em mobile */
+  .color span {
+      opacity: 1;
+  }
+
+  /* Desativa o efeito de hover */
+  .color:hover {
+      flex: none; /* Garante que não haja expansão ao tocar */
+  }
+
+  /* Ajusta a barra de status inferior */
+  #stats {
+      font-size: medium; /* Reduz a fonte para melhor leitura */
+      padding: 0 1em; /* Ajusta o padding lateral */
+  }
+}

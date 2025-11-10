@@ -1,0 +1,251 @@
+.principal5{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    display: grid;
+    justify-content: space-around;
+}
+
+
+
+/* From Uiverse.io by 1osm */ 
+.card3{
+    width: 190px;
+    height: 254px;
+    background: white;
+    box-shadow: 7px 5px 10px red;
+  }
+  
+  .imge {
+    height: 70px;
+    background-color: red;
+  }
+  
+  .imge .Usericon {
+    background-color: white;
+    transform: translateX(10px) translateY(10px);
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+  }
+  
+  .imge .UserName {
+    background-color: white;
+    width: 60px;
+    height: 15px;
+    border-width: 10px;
+    border-radius: 5px;
+    border-color: white;
+    color:white;
+    font-size: 15px;
+    font-weight: bold;
+    transform: translateX(70px) translateY(-35px);
+  }
+  
+  .imge .Id {
+    background-color: white;
+    width: 100px;
+    height: 15px;
+    border-width: 10px;
+    border-radius: 5px;
+    border-color: white;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    transform: translateX(70px) translateY(-25px);
+  }
+  
+  .Description {
+    border-color: white;
+    background-color: red;
+    transform: translate(5px, 6px);
+    width: 180px;
+    height: 130px;
+    border-radius: 5px;
+  }
+  
+  /*______Social Media______*/
+  .social-media:before {
+    content: " ";
+    display: block;
+    width: 100%;
+    height: 2px;
+    transform: translatey(10px);
+    background: red;
+  }
+  
+  .social-media a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .social-media a:last-child {
+    margin-right: 0;
+  }
+  
+  .social-media a svg {
+    color: red;
+    transform: translatex(25px) translateY(20px);
+    width: 20px;
+    fill: currentColor;
+  }
+
+  .feedbacks{
+    display: flex;
+    padding-top: 2vh;
+}
+
+.caixa{
+    padding-left: 10vh;
+}
+/* ============================================= */
+/* Adaptação para Dispositivos Móveis */
+/* ============================================= */
+@media (max-width: 768px) {
+  /* Define o container principal para empilhar os elementos */
+  .principal5 {
+      display: flex; /* Altera o grid para flexbox */
+      flex-direction: column; /* Empilha os elementos verticalmente */
+      align-items: center; /* Centraliza os itens na tela */
+      height: auto; /* Permite que a altura se ajuste ao conteúdo */
+      padding: 20px 0; /* Adiciona espaçamento superior e inferior */
+  }
+
+  /* Redefine as cartas para um layout responsivo */
+  .card3 {
+      width: 90%; /* Ocupa 90% da largura da tela */
+      height: auto; /* Altura se ajusta automaticamente */
+      margin-bottom: 20px; /* Adiciona espaçamento entre as cartas */
+  }
+  
+  /* Remove as transformações e ajusta o layout da imagem e texto */
+  .imge {
+      display: flex; /* Usa flexbox para organizar os elementos internos */
+      flex-direction: column; /* Empilha a imagem e o texto */
+      align-items: center;
+      height: auto;
+  }
+  
+  .imge .Usericon {
+      transform: none; /* Remove a transformação */
+      margin: 10px auto; /* Centraliza a imagem do usuário */
+  }
+  
+  .imge .UserName,
+  .imge .Id {
+      transform: none; /* Remove as transformações */
+      text-align: center;
+      width: 100%; /* Ocupa a largura total disponível */
+      margin: 5px auto; /* Adiciona espaçamento */
+  }
+
+  .Description {
+      transform: none; /* Remove a transformação */
+      width: 95%; /* Ocupa a maior parte da largura da carta */
+      height: auto; /* Altura se ajusta ao conteúdo */
+      margin: 10px auto; /* Centraliza o bloco de descrição */
+  }
+
+  /* Ajusta a organização dos links de redes sociais */
+  .social-media a svg {
+      transform: none; /* Remove a transformação */
+  }
+
+  /* Redefine o container de feedbacks */
+  .feedbacks {
+      flex-direction: column; /* Empilha os feedbacks verticalmente */
+      align-items: center;
+      padding-top: 10px;
+  }
+
+  .caixa {
+      padding-left: 0; /* Remove o padding que causava rolagem horizontal */
+      width: 100%;
+      display: flex;
+      justify-content: center; /* Centraliza o conteúdo dentro da caixa */
+  }
+}
+/* ============================================= */
+/* Adaptação para Dispositivos Móveis */
+/* ============================================= */
+@media (max-width: 768px) {
+  /* ... (restante do seu código) ... */
+
+  .Description {
+      transform: none;
+      width: 95%;
+      height: auto;
+      min-height: 100px; /* Adiciona uma altura mínima de 100px */
+      margin: 10px auto;
+      padding: 15px; /* Adiciona espaçamento interno para o texto não ficar colado nas bordas */
+      box-sizing: border-box; /* Garante que o padding não aumente a largura total */
+  }
+  
+  /* ... (restante do seu código) ... */
+}
+
+/* ============================================= */
+/* Adaptação para Dispositivos Móveis */
+/* ============================================= */
+@media (max-width: 768px) {
+  /* ... (restante do seu código) ... */
+
+  .card3 {
+      width: 90%; 
+      height: auto; /* Mantém a altura automática */
+      min-height: 254px; /* Adiciona uma altura mínima para evitar que a caixa fique achatada */
+      margin-bottom: 20px; 
+  }
+
+  /* ______Social Media______ */
+.social-media {
+  display: flex;
+  justify-content: center; /* Centraliza os ícones horizontalmente */
+  align-items: center;     /* Alinha os ícones verticalmente */
+  gap: 15px;               /* Adiciona espaço uniforme entre os ícones */
+  margin-top: 15px;        /* Adiciona um espaço acima do container */
+}
+
+/* Remove as regras de transformações e margens antigas */
+.social-media a {
+  text-decoration: none;
+  color: inherit;
+  margin-right: 0; /* Garante que a margem antiga seja removida */
+}
+
+.social-media a:last-child {
+  margin-right: 0;
+}
+
+.social-media a svg {
+  transform: none; /* Remove a transformação de posicionamento */
+  width: 20px;
+  height: 20px; /* Adicionei altura para garantir consistência */
+  fill: currentColor;
+}
+  
+  /* ... (restante do seu código) ... */
+}
+
+/* ============================================= */
+/* Adaptação para Dispositivos Móveis */
+/* ============================================= */
+@media (max-width: 768px) {
+  /* ... (outras regras do seu código) ... */
+
+  .caixa {
+      width: 100vw; /* Garante que a div ocupe 100% da largura da tela */
+      position: relative; /* Mantém a div no fluxo do documento */
+      left: 50%; /* Move a div para o centro */
+      transform: translateX(-50%); /* Ajusta a posição para centralizar perfeitamente */
+      padding: 0 10px; /* Opcional: Adiciona um pequeno padding interno para o conteúdo */
+  }
+
+  /* Adicione esta regra ao seu body para evitar barra de rolagem horizontal */
+  body {
+      overflow-x: hidden;
+  }
+
+  /* ... (outras regras do seu código) ... */
+}
